@@ -1,2 +1,2 @@
 # EDA_project
-exploratory data analysis project on ecommerce data
+Exploratory Data analysis project on Ecommerce data
